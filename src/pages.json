@@ -1,0 +1,126 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "首页"
+      }
+    },
+    {
+      "path": "pages/dialogue/topic",
+      "style": {
+        "navigationBarTitleText": "主题选择"
+      }
+    },
+    {
+      "path": "pages/dialogue/chat",
+      "style": {
+        "navigationBarTitleText": "实时对话"
+      }
+    },
+    {
+      "path": "pages/dialogue/report",
+      "style": {
+        "navigationBarTitleText": "对话报告"
+      }
+    },
+    {
+      "path": "pages/exam/index",
+      "style": {
+        "navigationBarTitleText": "考试模拟"
+      }
+    },
+    {
+      "path": "pages/exam/mock",
+      "style": {
+        "navigationBarTitleText": "模拟对话"
+      }
+    },
+    {
+      "path": "pages/exam/result",
+      "style": {
+        "navigationBarTitleText": "模拟成绩"
+      }
+    },
+    {
+      "path": "pages/word/index",
+      "style": {
+        "navigationBarTitleText": "单词主页"
+      }
+    },
+    {
+      "path": "pages/word/flashcard",
+      "style": {
+        "navigationBarTitleText": "闪卡速记"
+      }
+    },
+    {
+      "path": "pages/word/challenge",
+      "style": {
+        "navigationBarTitleText": "拼读闯关"
+      }
+    },
+    {
+      "path": "pages/word/review",
+      "style": {
+        "navigationBarTitleText": "复习计划"
+      }
+    },
+    {
+      "path": "pages/record/index",
+      "style": {
+        "navigationBarTitleText": "学习记录"
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationBarTitleText": "个人中心"
+      }
+    },
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "英语口语智能体",
+    "navigationBarBackgroundColor": "#4A90D9",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#4A90D9",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tab-home.png",
+        "selectedIconPath": "static/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/dialogue/topic",
+        "text": "对话",
+        "iconPath": "static/tab-dialogue.png",
+        "selectedIconPath": "static/tab-dialogue-active.png"
+      },
+      {
+        "pagePath": "pages/word/index",
+        "text": "单词",
+        "iconPath": "static/tab-word.png",
+        "selectedIconPath": "static/tab-word-active.png"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的",
+        "iconPath": "static/tab-profile.png",
+        "selectedIconPath": "static/tab-profile-active.png"
+      }
+    ]
+  }
+}
